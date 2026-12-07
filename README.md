@@ -86,9 +86,16 @@ My test showed 3 failed logins for my account, with SubStatus `0xC000006A` — w
 - VM is local in VirtualBox — free, no Azure VM charges
 - Turn the VM off when not practising, so no logs are ingested
 
-## Screenshots to add
+## Screenshots
 
-- Sentinel Logs results for `SecurityEvent`
-- 4625 query results
-- Full event details showing SubStatus `0xC000006A`
-- Azure Arc Machines page showing Win10-Lab connected
+Sentinel Logs results for `SecurityEvent`:
+
+![Sentinel Logs Results](Sentinel%20Logs%20Results.png)
+
+4625 query results — the failed logins:
+
+![4625 Results](4625%20Results.png)
+
+Azure Arc Machines page showing Win10-Lab connected:
+
+![Arc Machines page](Arc%20Machines%20page.png)
